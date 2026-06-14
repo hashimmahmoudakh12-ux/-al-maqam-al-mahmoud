@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg">
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="nasheeds.html">Nasheeds</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+  <h1>About Us</h1>
+  <p>
+    Al Maqaam Al Mahmoud is a digital Islamic-inspired space focused on faith,
+    unity, and sharing beneficial reminders and nasheeds.
+  </p>
+</div>
+
+</body>
+</html>
